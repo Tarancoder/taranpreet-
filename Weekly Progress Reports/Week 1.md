@@ -1,6 +1,6 @@
 # WEEK 1 – WEEKLY PROGRESS REPORT
 
-**Duration:** 22 June 2026 – 28 June 2026
+**Duration:** 22 June 2026 – 26 June 2026
 
 ## 1. Weekly Objectives
 To understand the fundamentals of Python programming and develop a basic understanding of Python syntax, operators, functions, loops, and data structures.
